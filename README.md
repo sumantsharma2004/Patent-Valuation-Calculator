@@ -79,6 +79,15 @@ docker compose down
   - `/health` -> `http://backend:8000/health`
   - `/` -> SPA fallback (`index.html`)
 
+## Free Deployment (Render)
+
+This repo includes a root `Dockerfile` and `render.yaml` for a single-service Render deployment. The Docker image builds the React frontend, copies the static output into FastAPI, and serves the UI plus API from the same origin.
+
+1. Push this repo to GitHub.
+2. In Render, create a new Blueprint from this repository.
+3. Use the `free` plan service defined in `render.yaml`.
+4. After deploy, open the generated `.onrender.com` URL.
+
 ## Local Development (Without Docker)
 
 Use this only if you intentionally want split frontend/backend processes.

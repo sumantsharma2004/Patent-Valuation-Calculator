@@ -1,9 +1,11 @@
 from datetime import datetime
+from pathlib import Path
 import re
 
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import Response
+from fastapi.staticfiles import StaticFiles
 
 from .currency_service import get_realtime_selected_to_usd
 from .formula_engine import FORMULA_VERSION, calculate_table
@@ -73,3 +75,8 @@ def generate_pdf(request: GenerateRequest):
         media_type="application/pdf",
         headers={"Content-Disposition": f"attachment; filename={filename}"},
     )
+
+
+static_dir = Path(__file__).resolve().parent / "static"
+if static_dir.exists():
+    app.mount("/", StaticFiles(directory=static_dir, html=True), name="static")
