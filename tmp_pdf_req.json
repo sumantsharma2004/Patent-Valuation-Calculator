@@ -1,0 +1,13 @@
+{
+  "input_payload": {
+    "company_name": "Test Co",
+    "start_year": 2019,
+    "year_range": 8,
+    "currency_code": "USD",
+    "global_sales_start_musd": 17300,
+    "cagr_pct": 9.97,
+    "market_share_decimal": 1,
+    "royalty_rate_decimal": 5,
+    "risk_adjusted_discount_rate_pct": 15
+  }
+}
