@@ -1,3 +1,5 @@
+Copyright (c) 2026 Gaurav Santhalia
+
 # Patent Valuation Calculator
 
 A web application for forward patent valuation with real-time currency conversion and PDF export.

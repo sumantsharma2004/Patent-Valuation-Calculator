@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gaurav Santhalia
+
 from datetime import datetime
 from pathlib import Path
 import re

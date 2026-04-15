@@ -1,4 +1,6 @@
-﻿from datetime import datetime, timezone
+# Copyright (c) 2026 Gaurav Santhalia
+
+from datetime import datetime, timezone
 import urllib.parse
 import urllib.request
 import json

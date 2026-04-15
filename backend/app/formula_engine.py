@@ -1,4 +1,6 @@
-﻿from decimal import Decimal, ROUND_HALF_UP, getcontext
+# Copyright (c) 2026 Gaurav Santhalia
+
+from decimal import Decimal, ROUND_HALF_UP, getcontext
 
 FORMULA_VERSION = "v3.0.0"
 

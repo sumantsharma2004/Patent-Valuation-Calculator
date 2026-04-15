@@ -1,4 +1,6 @@
-﻿import { useState } from "react";
+// Copyright (c) 2026 Gaurav Santhalia
+
+import { useState } from "react";
 
 type CurrencyCode = "USD" | "EUR";
 type CurrencyChoice = "" | CurrencyCode;
